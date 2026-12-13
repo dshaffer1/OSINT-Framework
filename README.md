@@ -21,7 +21,7 @@ https://dshaffer1.github.io/OSINT-Framework/
 Watch or star the project on Github: https://github.com/dshaffer1/OSINT-Framework
 
 ### Suggestions, Comments, Feedback
-Feedback or new tool suggestions are extremely welcome!  Please feel free to submit a pull request or open an issue on github.
+Feedback or new tool suggestions are extremely welcome!  Please feel free to submit a pull request on GitHub.
 
 ### Contribute with a GitHub Pull Request
 For new resources, please ensure that the site is available for public and free use.
