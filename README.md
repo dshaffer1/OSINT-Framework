@@ -1,6 +1,6 @@
 # OSINT Framework
 
-http://osintframework.com
+https://dshaffer1.github.io/OSINT-Framework/
 
 ## Notes
 OSINT framework focused on gathering information from free tools or resources. The intention is to help people find free OSINT resources. Some of the sites included might require registration or offer more data for $$$, but you should be able to get at least a portion of the available information for no cost.
@@ -9,7 +9,7 @@ I originally created this framework with an information security point of view. 
 
 Please visit the framework at the link below and good hunting!
 
-https://osintframework.com
+https://dshaffer1.github.io/OSINT-Framework/
 
 ### Legend
 (T) - Indicates a link to a tool that must be installed and run locally  
@@ -18,11 +18,10 @@ https://osintframework.com
 (M) - Indicates a URL that contains the search term and the URL itself must be edited manually  
 
 ### For Update Notifications
-Follow me on Twitter: @jnordine - https://twitter.com/jnordine  
-Watch or star the project on Github: https://github.com/lockfale/osint-framework
+Watch or star the project on Github: https://github.com/dshaffer1/OSINT-Framework
 
 ### Suggestions, Comments, Feedback
-Feedback or new tool suggestions are extremely welcome!  Please feel free to submit a pull request or open an issue on github or reach out on Twitter.
+Feedback or new tool suggestions are extremely welcome!  Please feel free to submit a pull request or open an issue on github.
 
 ### Contribute with a GitHub Pull Request
 For new resources, please ensure that the site is available for public and free use.
@@ -46,6 +45,6 @@ Thank you!
 
 ## OSINT Framework Website
 
-https://osintframework.com
+https://dshaffer1.github.io/OSINT-Framework/
 
 Happy Hunting!
